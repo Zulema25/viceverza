@@ -22,15 +22,17 @@ const cafeData = {
     { name: 'Malteadas', category: 'bebidas', description: 'Bebidas cremosas y frías. Pregunta por los sabores disponibles.', image: 'malteada', price: null },
   ],
   gallery: [
-    { image: 'capuchino', caption: 'Capuchino con arte latte' },
-    { image: 'desayuno', caption: 'Desayuno para compartir' },
-    { image: 'chilaquiles', caption: 'Chilaquiles' },
-    { image: 'crepas', caption: 'Crepas de frutos rojos' },
-    { image: 'interior', caption: 'Interior de cafetería' },
-    { image: 'mesas', caption: 'Mesas junto al ventanal' },
+    { image: 'viceversa-salon', caption: 'Salón con espejos redondos y muros de colores' },
+    { image: 'viceversa-cafe', caption: 'Café con arte latte en una taza negra' },
+    { image: 'viceversa-desayuno', caption: 'Desayuno con huevos, pan tostado y café' },
+    { image: 'viceversa-barra', caption: 'Barra de madera y espejos redondos en Viceversa Café' },
   ],
-  // Agrega los horarios confirmados como líneas de texto.
-  hours: [],
-  // Agrega los perfiles confirmados como objetos con name y url.
-  socials: [],
+  hours: [
+    'Lunes a jueves · 9:00 a 22:00',
+    'Viernes y sábado · 9:00 a 23:00',
+    'Domingo · 9:00 a 17:00',
+  ],
+  socials: [
+    { name: 'Instagram · @viceversacafe.mx', url: 'https://www.instagram.com/viceversacafe.mx/' },
+  ],
 };
